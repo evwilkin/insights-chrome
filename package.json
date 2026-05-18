@@ -133,13 +133,13 @@
     "@lit/react": "^1.0.8",
     "@openshift/dynamic-plugin-sdk": "^5.0.1",
     "@orama/orama": "^3.1.18",
-    "@patternfly/patternfly": "^6.4.0",
-    "@patternfly/quickstarts": "^6.4.0",
-    "@patternfly/react-charts": "^8.4.1",
-    "@patternfly/react-core": "^6.4.3",
-    "@patternfly/react-icons": "^6.4.0",
-    "@patternfly/react-table": "^6.4.3",
-    "@patternfly/react-tokens": "^6.4.0",
+    "@patternfly/patternfly": "6.5.0-prerelease.92",
+    "@patternfly/quickstarts": "6.5.0-prerelease.4",
+    "@patternfly/react-charts": "8.5.0-prerelease.31",
+    "@patternfly/react-core": "6.5.0-prerelease.78",
+    "@patternfly/react-icons": "6.5.0-prerelease.38",
+    "@patternfly/react-table": "6.5.0-prerelease.82",
+    "@patternfly/react-tokens": "6.5.0-prerelease.27",
     "@redhat-cloud-services/chrome": "^2.2.0",
     "@redhat-cloud-services/entitlements-client": "^4.0.8",
     "@redhat-cloud-services/frontend-components": "^7.4.1",
@@ -188,6 +188,14 @@
   },
   "nyc": {
     "report-dir": "cypress-coverage"
+  },
+  "overrides": {
+    "@patternfly/patternfly": "6.5.0-prerelease.92",
+    "@patternfly/react-core": "6.5.0-prerelease.78",
+    "@patternfly/react-icons": "6.5.0-prerelease.38",
+    "@patternfly/react-table": "6.5.0-prerelease.82",
+    "@patternfly/react-charts": "8.5.0-prerelease.31",
+    "@patternfly/react-tokens": "6.5.0-prerelease.27"
   },
   "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
 }
